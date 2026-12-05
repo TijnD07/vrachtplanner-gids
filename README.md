@@ -1,18 +1,28 @@
 <div align="center">
 
-![Vrachtplanner](docs/readme-banner.svg)
+![Filiaalportaal](docs/readme-banner.svg)
 
-**Van rooster en vrachtgegevens naar een verwachte eindtijd voor de colli.**
+**Vrachtplanning en Kruidvatclub-scanningspercentages op één plek.**
 
-[![Open de Vrachtplanner](https://img.shields.io/badge/Open_de_Vrachtplanner-BA2925?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vrachtplanner.tijnd.nl/)
+[![Open het Filiaalportaal](https://img.shields.io/badge/Open_het_Filiaalportaal-BA2925?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kv.tijnd.nl/)
 
-[Gebruikersgids](#gebruikersgids) · [Updates](#updates) · [Rekenregels](#hoe-rekent-de-planner)
+[Snel starten](#snel-starten) · [Vrachtplanner](#vrachtplanner) · [Scanningspercentage](#scanningspercentage) · [Beheer](#beheer) · [Updates](#updates)
 
 </div>
 
 ---
 
-## Gebruikersgids
+## Snel starten
+
+1. Open [kv.tijnd.nl](https://kv.tijnd.nl/) en meld je aan met je bestaande portaalaccount.
+2. Kies je filiaal als je toegang hebt tot meerdere filialen.
+3. Kies **Vrachtplanner** voor de dagelijkse planning of **Scanningspercentage** voor de Kruidvatclub-rapporten, als je daar toegang toe hebt.
+
+Het oude adres `vrachtplanner.tijnd.nl` verwijst door naar het nieuwe. Op het nieuwe adres meld je je één keer opnieuw aan. Voor gebruik van het portaal zelf heb je geen Microsoft-account nodig; dat is alleen relevant voor het koppelen van bronnen.
+
+## Vrachtplanner
+
+Van rooster en vrachtgegevens naar een verwachte eindtijd voor de colli.
 
 1. **Kies je dag** in **Planning**. Selecteer de datum waarop je de vracht verwerkt.
 2. **Controleer de invoer** onder **Personeel** en **Vrachtgegevens**.
@@ -85,6 +95,61 @@ Na goedkeuring kiest een platformbeheerder in **Beheer → Filialen** het betref
 
 </details>
 
+## Scanningspercentage
+
+Open **Scanningspercentage** via het menu. Dit dashboard toont de Kruidvatclub-weekscores van het gekozen filiaal. Welke onderdelen je ziet, hangt af van je rapportrechten.
+
+<details>
+<summary><strong>📈 De weekscore en trend bekijken</strong></summary>
+
+- Kies een week en vergelijk de score van het filiaal met het doel uit het rapport.
+- Pas in **Scanningspercentage per week** het bereik aan naar **4**, **12**, **26** weken of het **jaar**. Ontbrekende weken zijn geen nulmetingen.
+- **Uitgegeven kaarten** staat apart van het scanningspercentage. Het dashboard toont geen omzetbedragen. Waar een volumeschatting als zodanig is aangegeven, is het geen exact aantal transacties.
+
+</details>
+
+<details>
+<summary><strong>🏅 Ranglijsten en streaks lezen</strong></summary>
+
+- Wissel bij **Ranglijsten** tussen een **week** en het **jaar**. Beide gebruiken dezelfde weergave.
+- De **Hall of Fame** staat boven de trendgrafiek. De streakkaart licht de langste reeks uit. Week- en jaaroverzichten gebruiken de rapporten die zijn ingeladen; een jaaroverzicht is niet automatisch een volledig jaar.
+- Individuele kassascores, ranglijsten en streaks per medewerker horen bij de afzonderlijke toegang tot individuele gegevens. Houd bij het interpreteren van hoge of lage percentages rekening met het volume en het aantal beschikbare weken.
+
+</details>
+
+<details>
+<summary><strong>🔄 Ontbrekende of nog niet vernieuwde rapporten</strong></summary>
+
+iManage levert het filiaaltotaal en het rapport per caissière afzonderlijk. Die kunnen op verschillende momenten beschikbaar zijn. Een lege week betekent niet automatisch dat er niets is gescand. Is een rapport nog niet zichtbaar? Controleer de bronstatus met je beheerder.
+
+</details>
+
+## Beheer
+
+<details>
+<summary><strong>🔗 iManage koppelen en imports beheren</strong></summary>
+
+1. Kies eerst het juiste filiaal en open **Beheer → Bronnen**.
+2. Open **Scanningspercentage · iManage** en meld aan met het Microsoft-filiaalaccount. Rond eventuele Microsoft-verificatie af en kies **Klaar en controleren**.
+3. Wacht tot de filiaalaanmelding bevestigd is. Zet daarna automatisch ophalen aan voor dat filiaal wanneer dit beschikbaar is.
+4. Met **Haal weekrapporten op** kan een bevoegde beheerder ook een specifieke week aanvragen. Voor de status per bron ga je naar **Beheer → Systeemstatus → Bronstatus**.
+
+De twee rapporten worden afzonderlijk verwerkt. iManage bepaalt welke weken nog beschikbaar zijn voor import. Het eigen portaalaccount en de bronaanmelding staan los van elkaar.
+
+</details>
+
+<details>
+<summary><strong>🛡️ Rapportrechten per filiaal beheren</strong></summary>
+
+Platformbeheerders openen **Beheer → Gebruikers** en gaan bij het gewenste account naar **Scanningsrechten per filiaal**. Daar staan twee afzonderlijke opties:
+
+- **Filiaaltotalen bekijken** geeft toegang tot de resultaten van het filiaal.
+- **Individuele kassascores bekijken** is een extra recht voor persoonsgebonden uitsplitsingen.
+
+Geef gebruikers alleen de toegang die ze nodig hebben voor het juiste filiaal. Een rol voor vrachtplanning geeft niet automatisch toegang tot individuele kassascores. Deel screenshots of exports met medewerkersgegevens niet buiten de bevoegde groep.
+
+</details>
+
 <details>
 <summary><strong>⚙️ Rekeninstellingen, accounts en filialen beheren</strong></summary>
 
@@ -105,35 +170,10 @@ Voor een bestaand actief account gebruik je **Account bewerken → Wachtwoord re
 
 </details>
 
----
-
-## Updates
-
-<details>
-<summary><strong>🆕 Bekijk wat er is veranderd</strong></summary>
-
-Tijden zijn in Nederlandse tijd. Het overzicht begint bij de opening van de openbare gids op 13 november en bevat ook de live updates van die dag.
-
-| Datum | Tijd | Wat is er veranderd? |
-| --- | --- | --- |
-| 20 nov 2026 | 15:21 | Medewerkers toont een staafgrafiek met de gemiddelde normafwijking op dagen met overlap. |
-| 20 nov 2026 | 15:15 | Platformbeheerders kunnen de medewerkersanalyse per filiaal aan- en uitzetten. |
-| 20 nov 2026 | 15:00 | Het tabblad Medewerkers vervangt de fictieve demo. Persoonsgebonden analyse blijft uitgeschakeld. |
-| 20 nov 2026 | 12:45 | Beheerders kunnen onder Historie & analyse dagparen en onzekerheid verkennen met fictieve medewerkers en vrachtdagen. |
-| 14 nov 2026 | 00:04 | Dit updateoverzicht toegevoegd aan de gebruikersgids. |
-| 13 nov 2026 | 23:09 | De gebruikersgids is openbaar beschikbaar en kan worden gedeeld. |
-| 13 nov 2026 | 22:53 | Medewerkers kunnen zelf hun wachtwoord kiezen via een eenmalige uitnodigings- of resetlink. |
-| 13 nov 2026 | 22:27 | Extra inzet heeft een schuifregelaar. **Gebruik bronrooster** staat ook onder **Personeel**. |
-| 13 nov 2026 | 22:17 | Streeftijd per vrachtdag, voorstellen voor extra inzet en een kopieerbare groepsoproep toegevoegd. Opgeslagen brongegevens blijven zichtbaar bij een storing. Bij aankomst staat of de vracht binnen het levervenster viel. |
-| 13 nov 2026 | 21:57 | De voorbereiding begint volgens het rooster. Het overzicht toont de berekende starttijd als er geen aankomsttijd beschikbaar is. |
-| 13 nov 2026 | 21:47 | WhatsApp krijgt een korte en uitgebreide versie, een voorbeeld en een optionele link. |
-| 13 nov 2026 | 21:32 | De uitleg staat direct onder **Overig werk** en **Kassa opmaken**. |
-| 13 nov 2026 | 21:28 | De planner reserveert twee medewerkers tegelijk voor kassa-opmaak. |
-| 13 nov 2026 | 21:25 | Kassa-opmaak kreeg een eigen instelling bij **Voorbereiding en overige werkzaamheden**. |
-
-</details>
 
 ## Wie kan wat?
+
+De rollen hieronder gaan over het portaal en de vrachtplanning. Voor scanningsrapporten gelden daarnaast de aparte rapportrechten per filiaal.
 
 👁️ **Verkoopmedewerker** — Compact of uitgebreid alleen-lezen overzicht, afhankelijk van het account.
 
@@ -173,4 +213,37 @@ Tijden zijn in Nederlandse tijd. Het overzicht begint bij de opening van de open
 
 De prognose gebruikt geplande inzet en geschatte pauzes. Werkelijk verwerkte colli, individuele werksnelheid en verschillen in vrachtmix worden niet gemeten. Bij onvoldoende bezetting toont de planner een tekort. Een eventuele uitloopprognose gaat uit van dezelfde vulbezetting na de laatste dienst.
 
+
 ---
+
+## Updates
+
+| Datum | Wat is er veranderd? |
+| --- | --- |
+| 5 dec 2026 | Het Filiaalportaal verhuist naar [kv.tijnd.nl](https://kv.tijnd.nl/). Links op het oude adres verwijzen door. |
+| 5 dec 2026 | Scanningspercentage toegevoegd aan de bestaande navigatie, met iManage als bron, week- en jaaroverzichten en afzonderlijke rapportrechten. |
+
+<details>
+<summary><strong>🕘 Eerdere updates van de Vrachtplanner</strong></summary>
+
+Tijden zijn in Nederlandse tijd. Het overzicht begint bij de opening van de openbare gids op 13 november en bevat ook de live updates van die dag.
+
+| Datum | Tijd | Wat is er veranderd? |
+| --- | --- | --- |
+| 20 nov 2026 | 15:21 | Medewerkers toont een staafgrafiek met de gemiddelde normafwijking op dagen met overlap. |
+| 20 nov 2026 | 15:15 | Platformbeheerders kunnen de medewerkersanalyse per filiaal aan- en uitzetten. |
+| 20 nov 2026 | 15:00 | Het tabblad Medewerkers vervangt de fictieve demo. Persoonsgebonden analyse blijft uitgeschakeld. |
+| 20 nov 2026 | 12:45 | Beheerders kunnen onder Historie & analyse dagparen en onzekerheid verkennen met fictieve medewerkers en vrachtdagen. |
+| 14 nov 2026 | 00:04 | Dit updateoverzicht toegevoegd aan de gebruikersgids. |
+| 13 nov 2026 | 23:09 | De gebruikersgids is openbaar beschikbaar en kan worden gedeeld. |
+| 13 nov 2026 | 22:53 | Medewerkers kunnen zelf hun wachtwoord kiezen via een eenmalige uitnodigings- of resetlink. |
+| 13 nov 2026 | 22:27 | Extra inzet heeft een schuifregelaar. **Gebruik bronrooster** staat ook onder **Personeel**. |
+| 13 nov 2026 | 22:17 | Streeftijd per vrachtdag, voorstellen voor extra inzet en een kopieerbare groepsoproep toegevoegd. Opgeslagen brongegevens blijven zichtbaar bij een storing. Bij aankomst staat of de vracht binnen het levervenster viel. |
+| 13 nov 2026 | 21:57 | De voorbereiding begint volgens het rooster. Het overzicht toont de berekende starttijd als er geen aankomsttijd beschikbaar is. |
+| 13 nov 2026 | 21:47 | WhatsApp krijgt een korte en uitgebreide versie, een voorbeeld en een optionele link. |
+| 13 nov 2026 | 21:32 | De uitleg staat direct onder **Overig werk** en **Kassa opmaken**. |
+| 13 nov 2026 | 21:28 | De planner reserveert twee medewerkers tegelijk voor kassa-opmaak. |
+| 13 nov 2026 | 21:25 | Kassa-opmaak kreeg een eigen instelling bij **Voorbereiding en overige werkzaamheden**. |
+
+</details>
+
