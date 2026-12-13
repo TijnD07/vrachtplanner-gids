@@ -111,7 +111,7 @@ Open **Scanningspercentage** via het menu. Dit dashboard toont de Kruidvatclub-w
 <details>
 <summary><strong>🏅 Ranglijsten en streaks lezen</strong></summary>
 
-- Wissel bij **Ranglijsten** tussen een **week** en het **jaar**. Beide gebruiken dezelfde weergave.
+- Wissel bij **Ranglijsten** tussen een **week** en het **jaar**. Beide gebruiken dezelfde weergave. De weekranglijst gebruikt per caissière het officiële weektotaal (**Totaal**) uit iManage en houdt **CUM** apart.
 - De **Hall of Fame** staat boven de trendgrafiek. De streakkaart licht de langste reeks uit. Week- en jaaroverzichten gebruiken de rapporten die zijn ingeladen; een jaaroverzicht is niet automatisch een volledig jaar.
 - Individuele kassascores, ranglijsten en streaks per medewerker horen bij de afzonderlijke toegang tot individuele gegevens. Houd bij het interpreteren van hoge of lage percentages rekening met het volume en het aantal beschikbare weken.
 
@@ -132,7 +132,7 @@ iManage levert het filiaaltotaal en het rapport per caissière afzonderlijk. Die
 1. Kies eerst het juiste filiaal en open **Beheer → Bronnen**.
 2. Open **Scanningspercentage · iManage** en meld aan met het Microsoft-filiaalaccount. Rond eventuele Microsoft-verificatie af en kies **Klaar en controleren**.
 3. Wacht tot de filiaalaanmelding bevestigd is. Zet daarna automatisch ophalen aan voor dat filiaal wanneer dit beschikbaar is.
-4. Met **Haal weekrapporten op** kan een bevoegde beheerder ook een specifieke week aanvragen. Voor de status per bron ga je naar **Beheer → Systeemstatus → Bronstatus**.
+4. Met **Haal weekrapporten op** kan een bevoegde beheerder ook een specifieke week aanvragen of opnieuw ophalen om een opgeslagen week bij te werken; als ophalen mislukt blijven bestaande gegevens behouden. Ontbrekende eerdere weken worden bij automatisch ophalen dagelijks opnieuw geprobeerd. Voor de status per bron ga je naar **Beheer → Systeemstatus → Bronstatus**.
 
 De twee rapporten worden afzonderlijk verwerkt. iManage bepaalt welke weken nog beschikbaar zijn voor import. Het eigen portaalaccount en de bronaanmelding staan los van elkaar.
 
@@ -199,7 +199,7 @@ De rollen hieronder gaan over het portaal en de vrachtplanning. Voor scanningsra
 <summary><strong>📦 Kassa-opmaak, voorbereiding en overig werk</strong></summary>
 
 - **Kassa-opmaak** — Bij een ingestelde duur zoekt de planner het eerste aaneengesloten blok waarin twee medewerkers beschikbaar zijn. Met 0 minuten staat deze taak uit.
-- **Binnenhalen en splitsen** — Standaard 30 minuten met twee vrije medewerkers. De planner zoekt vanaf de vroegste start een aaneengesloten blok met voldoende bezetting. Het vullen begint na dit blok zodra er vulcapaciteit beschikbaar is.
+- **Binnenhalen en splitsen** — Standaard 30 minuten met twee vrije medewerkers. Met minder beschikbare medewerkers duurt de voorbereiding naar verhouding langer. Het vullen begint zodra de voorbereiding klaar is en er vulcapaciteit beschikbaar is.
 - **Overig werk** — Standaard één persoonuur, zo vroeg mogelijk ingepland. Tijdens het splitsen komt dit werk bij andere vrije medewerkers terecht. Resterend werk kan het vullen uitstellen.
 
 </details>
@@ -218,10 +218,17 @@ De prognose gebruikt geplande inzet en geschatte pauzes. Werkelijk verwerkte col
 
 ## Updates
 
-| Datum | Wat is er veranderd? |
-| --- | --- |
-| 5 dec 2026 | Het Filiaalportaal verhuist naar [kv.tijnd.nl](https://kv.tijnd.nl/). Links op het oude adres verwijzen door. |
-| 5 dec 2026 | Scanningspercentage toegevoegd aan de bestaande navigatie, met iManage als bron, week- en jaaroverzichten en afzonderlijke rapportrechten. |
+Tijden zijn in Nederlandse tijd (Europe/Amsterdam).
+
+| Datum | Tijd | Wat is er veranderd? |
+| --- | --- | --- |
+| 14 dec 2026 | 00:22 | Scanningspercentage toont nu ook de filiaalnaam in de kop en de donkere modus start zonder kleurflits. |
+| 13 dec 2026 | 22:33 | Overzichtelijkere beheerschermen voor **Gebruikers**, **Systeemstatus** en **Filialen**; **Scanningspercentage** volgt nu zowel lichte als donkere modus. |
+| 13 dec 2026 | 22:21 | WatsOnline kiest nu automatisch de juiste roosterweek op basis van de verwerkingsdatum. |
+| 13 dec 2026 | 22:08 | **Beheer → Bronnen** vernieuwd met statusbadges en gescheiden blokken voor Vrachtplanner-bronnen en iManage. |
+| 13 dec 2026 | 21:57 | De weekranglijst gebruikt per caissière het officiële **Totaal** uit iManage (**CUM** blijft apart); handmatig opnieuw ophalen kan bestaande weken bijwerken en diverse bron- en planningsmeldingen zijn verbeterd. |
+| 5 dec 2026 | Onbekend | Het Filiaalportaal verhuist naar [kv.tijnd.nl](https://kv.tijnd.nl/). Links op het oude adres verwijzen door. |
+| 5 dec 2026 | Onbekend | Scanningspercentage toegevoegd aan de bestaande navigatie, met iManage als bron, week- en jaaroverzichten en afzonderlijke rapportrechten. |
 
 <details>
 <summary><strong>🕘 Eerdere updates van de Vrachtplanner</strong></summary>
