@@ -118,33 +118,33 @@ Na goedkeuring kiest een platformbeheerder in **Beheer → Filialen** het betref
 Open **Scanningspercentage** via het menu. Dit dashboard toont de Kruidvatclub-weekscores van het gekozen filiaal. Welke onderdelen je ziet, hangt af van je rapportrechten.
 
 <details>
-<summary><strong>📈 De weekscore, kanalen en trend bekijken</strong></summary>
+<summary><strong>📈 De weekscore, kanalen en trends bekijken</strong></summary>
 
 - Gebruik de weekknoppen (`‹`/`›`) of de weekkiezer bovenaan om snel tussen beschikbare rapportweken te wisselen.
-- Het dashboard maakt duidelijk onderscheid tussen **Filiaalscore (op omzet)** (inclusief het iManage-verschil in gescande kaarten t.o.v. budget) en **Kassascores (op transacties)** uit het caissièrerapport. Het dashboard toont geen omzetbedragen.
-- **Bemande kassa’s vs. Zelfscan (SCO)** — bij filialen met zelfscan staat direct onder de KPI-kaarten een eigen vergelijking met officiële iManage-scores, transactievolumes, volume-aandeel, het onderlinge verschil en een historische kanaaltrend per week. Filialen zonder zelfscan zien dit blok niet.
+- De **Filiaalscore** is scanning op omzet (omzet klantenkaart ÷ totale omzet, inclusief het iManage-verschil in gescande kaarten t.o.v. budget). De **kassa- en kanaalscores** komen uit het iManage-caissièrerapport, met het aantal transacties (bonnen) als volume. Het dashboard toont geen omzetbedragen.
+- **Bemande kassa’s vs. Zelfscan (SCO)** — bij filialen met zelfscan staat één compacte vergelijking met officiële iManage-scores, transactievolumes, volume-aandeel en het onderlinge verschil; daaronder staan de filiaaltrend en de kanaaltrend (incl. SCO-aandeel per week) naast elkaar. Filialen zonder zelfscan zien deze SCO-onderdelen niet.
 - Pas in **Filiaalscore per week** het bereik aan naar **4**, **12**, **26** weken of het **jaar**. Ontbrekende weken zijn geen nulmetingen.
 - **Uitgegeven kaarten** toont de nieuw uitgegeven klantenkaarten van de gekozen week en het cumulatieve totaal.
 
 </details>
 
 <details>
-<summary><strong>🏅 Ranglijsten en Hall of Fame lezen</strong></summary>
+<summary><strong>🏅 Hall of Fame en ranglijsten lezen</strong></summary>
 
-- Wissel bij **Ranglijsten** tussen een **week** en het **jaar**. De weekranglijst gebruikt per caissière het officiële weektotaal (**Totaal**) uit iManage (alleen bemande kassa's) en houdt **CUM** apart. Lange lijsten tonen de top 8 direct met een knop om alle overige caissières open te klappen.
-- Naast de ranglijst staat de **Hall of Fame** (top 3 over 4 beschikbare weken). De bovenste KPI-strip toont daarnaast het aandeel medewerkers op budget en de langste actieve streak.
+- Direct onder de KPI-kaarten staat het **Hall of Fame**-podium over de volle breedte met de exacte 4-weekse periode (bijv. *W46 t/m W49*) voor medewerkers die alle vier weken actief waren op bemande kassa's (≥25 transacties per week).
+- Daaronder staan de **Ranglijsten** op volle breedte met wissel tussen **week** en **jaar**. De weekranglijst gebruikt per caissière het officiële weektotaal (**Totaal**) uit iManage (alleen bemande kassa's) en houdt **CUM** apart. Lange lijsten tonen de top 8 direct met een knop om alle overige caissières open te klappen.
 - Individuele kassascores, ranglijsten en streaks per medewerker horen bij de afzonderlijke toegang tot individuele gegevens. Houd bij het interpreteren van hoge of lage percentages rekening met het volume en het aantal beschikbare weken.
 
 </details>
 
 <details>
-<summary><strong>🎯 Coachen &amp; complimenteren en dagpatroon</strong></summary>
+<summary><strong>🎯 Dagpatroon en Coachen &amp; complimenteren</strong></summary>
 
-Met toegang tot individuele kassascores toont het dashboard de kaart **Coachen & complimenteren** voor de gekozen week (alleen bemande kassa's met minimaal 25 transacties):
+Met toegang tot individuele kassascores toont het dashboard twee aparte, overzichtelijke kaarten voor de gekozen week:
 
-- **Complimenten · Grootste stijgers** — licht tot drie collega's uit die minstens +1,0 procentpunt hoger scoorden dan hun eigen jaargemiddelde (**CUM**). Zo beloon je zichtbare groei, ook buiten de top 3 van de ranglijst.
-- **Coachen · Onder weekbudget** — toont wie onder het weekbudget bleef met een duidelijk patroonlabel (*Incidenteel*, *Stijgend*, *Dip t.o.v. CUM* of *Structureel*), de zwakste werkdag van de week en een concreet doel (bijv. *~1 extra kaart per 20 klanten*).
-- **Dagpatroon kassa’s** — toont het gewogen kassapercentage en aantal transacties per dag van de week en licht de zwakste dag uit als die onder budget lag. Bij filialen met zelfscan staat de dagscore van **SCO** er per weekdag direct onder.
+- **Dagpatroon kassa’s** — toont als zelfstandig blok het daggewogen percentage en aantal transacties per dag van de week (en bij filialen met zelfscan direct per weekdag ook de SCO-score).
+- **Complimenten · Grootste stijgers** — licht tot drie collega's uit die minstens +1,0 procentpunt hoger scoorden dan hun eigen jaargemiddelde (**CUM**, bij ≥25 transacties).
+- **Coachen · Onder weekbudget** — toont wie onder de filiaalbudget-richtlijn bleef (≥25 transacties) met een patroonlabel (*Incidenteel*, *Stijgend*, *Dip t.o.v. CUM* of *Structureel*), de zwakste werkdag en een indicatieve vuistregel bij gemiddelde bonwaarde (of *bijna op richtlijn* bij kleine verschillen).
 
 </details>
 
@@ -253,6 +253,7 @@ Tijden zijn in Nederlandse tijd (Europe/Amsterdam).
 
 | Datum | Tijd | Wat is er veranderd? |
 | --- | --- | --- |
+| 14 dec 2026 | 15:15 | **Scanningspercentage** verder opgeschoond en compacter gemaakt: minder dubbele cijfers, **Hall of Fame**-podium prominent over de volle breedte met duidelijke weekperiode, **Ranglijsten** op volle breedte, compacte grafieken naast elkaar, zelfstandig **Dagpatroon**, aangescherpte statistische uitleg (omzet vs. transactievolume) en korter scrollen op mobiel. |
 | 14 dec 2026 | 14:55 | Volledig vernieuwd **Scanningspercentage**-dashboard met compacte weeknavigatie (`‹`/`›`), helder onderscheid tussen scanning op omzet en op transacties, prominente vergelijking **Bemande kassa’s vs. Zelfscan (SCO)** (inclusief volume-aandeel, verschil en historische kanaaltrend bij filialen met zelfscan), compactere ranglijsten en een vernieuwde **Coachen & complimenteren**-weergave in lichte en donkere modus. |
 | 14 dec 2026 | 14:20 | iManage-import van Scanningspercentage verbeterd voor filialen met zelfscan (SCO) en voor het betrouwbaarder ophalen van eerdere rapportweken. |
 | 14 dec 2026 | 10:10 | Volledig herontwerp van de Vrachtplanner (**Overzicht**, **Personeel** en **Vrachtgegevens**) met moderne kaarten, duidelijke statuskleuren, snelle dagwissel-knoppen (`‹`/`›`) tussen verwerkingsdagen en een compacte mobiele weergave in lichte en donkere modus. |
