@@ -170,14 +170,16 @@ iManage levert het filiaaltotaal en het rapport per caissière afzonderlijk. Die
 ## Beheer
 
 <details>
-<summary><strong>🔗 iManage koppelen en imports beheren</strong></summary>
+<summary><strong>🔗 Bronnen aanmelden (Microsoft-bronnen &amp; WatsOnline) en iManage-imports beheren</strong></summary>
 
 1. Kies eerst het juiste filiaal en open **Beheer → Bronnen**.
-2. Open **Scanningspercentage · iManage** en meld aan met het Microsoft-filiaalaccount. Rond eventuele Microsoft-verificatie af en kies **Klaar en controleren**.
-3. Wacht tot de filiaalaanmelding bevestigd is. Zet daarna automatisch ophalen aan voor dat filiaal wanneer dit beschikbaar is.
-4. Met **Haal weekrapporten op** kan een bevoegde beheerder ook een specifieke week aanvragen of opnieuw ophalen om een opgeslagen week bij te werken; als ophalen mislukt blijven bestaande gegevens behouden. Ontbrekende eerdere weken worden bij automatisch ophalen dagelijks opnieuw geprobeerd. Voor de status per bron ga je naar **Beheer → Systeemstatus → Bronstatus**.
+2. Optioneel (eenmalig): stel onder **Beheer → Filialen → Bronkoppeling** het **Microsoft-account voor bronnen** in zodat dit bij aanmelden automatisch wordt ingevuld (wachtwoorden worden nooit opgeslagen).
+3. Tik op **Aanmelden bij Microsoft-bronnen**. De echte Microsoft-aanmeldpagina opent op telefoon direct in mobiel formaat. Vul je wachtwoord in via **Invoeren &amp; doorgaan** en kies met één tik voor telefonische verificatie (**Bellen naar …**), terwijl alle overige MFA-opties op het scherm beschikbaar blijven.
+4. Zodra de aanmelding gelukt is, verbindt en controleert het portaal **Simacan**, **Colli (WatsInStore)** én **iManage** automatisch en start direct de verversing — handmatig klikken op **Klaar en controleren** is normaal niet meer nodig. Ook bij latere iManage-imports wordt een nog geldige Microsoft-sessie stil hergebruikt.
+5. Voor **Rooster · WatsOnline** (meestal een eigen account los van Microsoft) gebruik je **Inloggen bij WatsOnline**. Ook dit sluit en ververst automatisch zodra het rooster laadt.
+6. Met **Haal weekrapporten op** kan een bevoegde beheerder voor iManage ook een specifieke week aanvragen of opnieuw ophalen om een opgeslagen week bij te werken; als ophalen mislukt blijven bestaande gegevens behouden. Ontbrekende eerdere weken worden bij automatisch ophalen dagelijks opnieuw geprobeerd. Voor de status per bron ga je naar **Beheer → Systeemstatus → Bronstatus**.
 
-De twee rapporten worden afzonderlijk verwerkt. iManage bepaalt welke weken nog beschikbaar zijn voor import. Het eigen portaalaccount en de bronaanmelding staan los van elkaar.
+De twee scanningsrapporten worden afzonderlijk verwerkt. iManage bepaalt welke weken nog beschikbaar zijn voor import. Het eigen portaalaccount en de bronaanmelding staan los van elkaar.
 
 </details>
 
@@ -265,6 +267,7 @@ Tijden zijn in Nederlandse tijd (Europe/Amsterdam).
 
 | Datum | Tijd | Wat is er veranderd? |
 | --- | --- | --- |
+| 14 dec 2026 | 22:25 | **Bronnen aanmelden** sterk vereenvoudigd en mobielvriendelijker gemaakt: één **Aanmelden bij Microsoft-bronnen** verbindt en controleert Simacan, Colli (WatsInStore) en iManage automatisch zonder op *Klaar en controleren* te klikken, met per filiaal instelbaar Microsoft-account, mobiele weergave van de echte Microsoft-pagina, één prominente knop voor telefonische MFA (**Bellen naar**) met behoud van overige opties, stille SSO-verversing voor iManage en automatische afronding bij WatsOnline. |
 | 14 dec 2026 | 21:22 | Tabblad **Medewerkers** in Historie & analyse vereenvoudigd door de losse afwijkingsgrafiek en medewerkerstabel samen te voegen tot één overzichtskaart met inline balken, sorteermogelijkheid (**Naam** / **Afwijking**) en compacte mobiele kaarten zonder dubbele informatie. |
 | 14 dec 2026 | 21:07 | **Historie & analyse** volledig herontworpen in lijn met de Vrachtplanner en Scanningspercentage: snelle periodeknoppen (`30 dgn`, `90 dgn`, `Dit jaar`, `Alle dagen`), vier overzichtelijke KPI-kaarten met nauwkeurigheidsbalk en effectief tempo t.o.v. norm, interactieve grafiek **Verloop per vrachtdag** (`Afwijking`, `Eindtijden`, `Tempo`) met klikbare details, **Per vrachtdag**-vergelijking, **Model & norminzicht**, verdiepende analyses (vrachtgrootte, normversies, Simacan-aankomst en colli vs. werktijd met normlijn), filterbare registraties en een moderne mobiele weergave in lichte en donkere modus. |
 | 14 dec 2026 | 17:26 | **Deel poster** toegevoegd aan Scanningspercentage: maak in één klik een scherpe, motiverende 4:5 **WhatsApp-teamposter** (week- of 4-wekenoverzicht, licht of donker, met namen of anoniem) met filiaalscore, budget, nieuwe kaarten, team op budget, compacte Kassa vs. Zelfscan (bij SCO), Top 3-podium, grootste stijgers, mini-trendlijn en begeleidende WhatsApp-tekst — direct deelbaar, te kopiëren of te downloaden als PNG. |
