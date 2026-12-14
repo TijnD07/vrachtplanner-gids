@@ -122,8 +122,8 @@ Open **Scanningspercentage** via het menu. Dit dashboard toont de Kruidvatclub-w
 
 - Gebruik de weekknoppen (`‹`/`›`) of de weekkiezer bovenaan om snel tussen beschikbare rapportweken te wisselen.
 - De **Filiaalscore** is scanning op omzet (omzet klantenkaart ÷ totale omzet, inclusief het iManage-verschil in gescande kaarten t.o.v. budget). De **kassa- en kanaalscores** komen uit het iManage-caissièrerapport, met het aantal transacties (bonnen) als volume. Het dashboard toont geen omzetbedragen.
-- **Bemande kassa’s vs. Zelfscan (SCO)** — bij filialen met zelfscan staat één compacte vergelijking met officiële iManage-scores, transactievolumes, volume-aandeel en het onderlinge verschil; daaronder staan de filiaaltrend en de kanaaltrend (incl. SCO-aandeel per week) naast elkaar. Filialen zonder zelfscan zien deze SCO-onderdelen niet.
-- Pas in **Filiaalscore per week** het bereik aan naar **4**, **12**, **26** weken of het **jaar**. Ontbrekende weken zijn geen nulmetingen.
+- **Bemande kassa’s vs. Zelfscan (SCO)** — bij filialen met zelfscan staat één compacte vergelijking met officiële iManage-scores, transactievolumes, volume-aandeel en het onderlinge verschil. Filialen zonder zelfscan zien deze SCO-onderdelen niet.
+- **Verloop per week** — één grafiek over de volle breedte met gedeelde periodefilter (**4**, **12**, **26** weken of het **jaar**) en aan- en uitzetbare lijnen voor **Filiaalscore (omzet)**, **Filiaalbudget** en (bij filialen met zelfscan) **Bemande kassa’s** en **Zelfscan (SCO)** inclusief wekelijks SCO-aandeel. Ontbrekende weken blijven leeg.
 - **Uitgegeven kaarten** toont de nieuw uitgegeven klantenkaarten van de gekozen week en het cumulatieve totaal.
 
 </details>
@@ -253,6 +253,7 @@ Tijden zijn in Nederlandse tijd (Europe/Amsterdam).
 
 | Datum | Tijd | Wat is er veranderd? |
 | --- | --- | --- |
+| 14 dec 2026 | 15:28 | **Verloop per week** in Scanningspercentage samengevoegd tot één overzichtelijke grafiek over de volle breedte met gedeelde periodefilter (`4 wk`, `12 wk`, `26 wk`, `Jaar`) en afzonderlijk aan- en uitzetbare lijnen voor filiaalscore, bemande kassa's, zelfscan (bij SCO-filialen) en filiaalbudget. |
 | 14 dec 2026 | 15:15 | **Scanningspercentage** verder opgeschoond en compacter gemaakt: minder dubbele cijfers, **Hall of Fame**-podium prominent over de volle breedte met duidelijke weekperiode, **Ranglijsten** op volle breedte, compacte grafieken naast elkaar, zelfstandig **Dagpatroon**, aangescherpte statistische uitleg (omzet vs. transactievolume) en korter scrollen op mobiel. |
 | 14 dec 2026 | 14:55 | Volledig vernieuwd **Scanningspercentage**-dashboard met compacte weeknavigatie (`‹`/`›`), helder onderscheid tussen scanning op omzet en op transacties, prominente vergelijking **Bemande kassa’s vs. Zelfscan (SCO)** (inclusief volume-aandeel, verschil en historische kanaaltrend bij filialen met zelfscan), compactere ranglijsten en een vernieuwde **Coachen & complimenteren**-weergave in lichte en donkere modus. |
 | 14 dec 2026 | 14:20 | iManage-import van Scanningspercentage verbeterd voor filialen met zelfscan (SCO) en voor het betrouwbaarder ophalen van eerdere rapportweken. |
