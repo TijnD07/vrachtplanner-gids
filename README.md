@@ -250,6 +250,7 @@ Tijden zijn in Nederlandse tijd (Europe/Amsterdam).
 
 | Datum | Tijd | Wat is er veranderd? |
 | --- | --- | --- |
+| 14 dec 2026 | 01:17 | Scanningspercentage opent voortaan automatisch op de meest recente beschikbare rapportweek en schakelt pas over naar de nieuwe week zodra dat rapport binnen is. |
 | 14 dec 2026 | 01:05 | Scanningspercentage uitgebreid met de kaart **Coachen & complimenteren** (stijgers t.o.v. eigen CUM, coachfocus, dagpatroon en optioneel zelfscan); **Account → Meldingen** toegevoegd voor optionele pushmeldingen en installatie als app op telefoon of desktop. |
 | 14 dec 2026 | 00:22 | Scanningspercentage toont nu ook de filiaalnaam in de kop en de donkere modus start zonder kleurflits. |
 | 13 dec 2026 | 22:33 | Overzichtelijkere beheerschermen voor **Gebruikers**, **Systeemstatus** en **Filialen**; **Scanningspercentage** volgt nu zowel lichte als donkere modus. |
