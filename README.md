@@ -103,13 +103,13 @@ Vink **Link naar deze planning toevoegen** aan als je de filiaal- en datumlink w
 
 Leidinggevenden en beheerders klikken op **Vracht klaar**, controleren de werkelijke eindtijd en kunnen het aantal gereedgemaakte trolleys invullen. Bij de registratie bewaart de server de berekende prognose, het rooster, de normen en de gebruikte brongegevens. Correcties vragen om een reden en worden aan de historie toegevoegd.
 
-Beheerders openen **Historie & analyse** om registraties, afwijkingen van de normtijd, brongegevens en normversies te bekijken. De periodefilter geldt ook voor CSV- en JSON-exports.
+Beheerders openen **Historie & analyse** voor drie tabbladen (**Overzicht**, **Analyse** en **Medewerkers**) met snelle periodeknoppen (`30 dgn`, `90 dgn`, `Dit jaar`, `Alle dagen`) en aangepaste datumkeuze:
 
-Onder **Historie & analyse → Medewerkers** staat het tabblad voor normafwijkingen per medewerker. De analyse gebruikt de geselecteerde periode, afgeronde vrachten en de daarbij opgeslagen roosters. Deze functie staat uit zolang gebruik van persoonsgebonden gegevens voor deze analyse niet is goedgekeurd.
+- **Overzicht** — toont vier kern-KPI’s (gemiddelde afwijking, betrouwbaarheid binnen ±15/±30/±60 min, historisch effectief tempo t.o.v. de huidige dagnorm en gemiddelde werkelijke eindtijd), een interactieve grafiek **Verloop per vrachtdag** (wissel tussen **Afwijking**, **Eindtijden** en **Tempo**; klik of tik op een vrachtdag voor details), een vergelijking **Per vrachtdag** (per weekdag), **Model & norminzicht** en de filterbare lijst met **Geregistreerde vrachtdagen** inclusief details, brongegevens en correcties.
+- **Analyse** — biedt verdiepende inzichten over een instelbaar aantal vrachten: **Colli en effectieve werktijd** met de huidige dagnorm als referentielijn, **Vrachtgrootte & uitloop** (kleine, gemiddelde en grote vrachten), **Normversies vergeleken**, **Aankomst vs. eindtijd (Simacan)** waar beschikbaar en optioneel **Inhoud-1**.
+- **Medewerkers** — toont (alleen wanneer ingeschakeld voor het filiaal) normafwijkingen per medewerker op basis van geplande roosteruren en vergelijkbare dagparen. De staafgrafiek **Gemiddelde afwijking met overlap** toont per medewerker links eerder klaar en rechts later klaar dan de norm; klik op een naam voor detailgrafieken. Deze functie staat standaard uit zolang gebruik van persoonsgebonden gegevens niet is goedgekeurd. Na goedkeuring kan een platformbeheerder dit per filiaal aan- of uitzetten via **Beheer → Filialen**.
 
-De staafgrafiek **Gemiddelde afwijking met overlap** toont per medewerker het gemiddelde uit de kolom **Gem. met overlap**. Links betekent eerder klaar dan de norm, rechts later.
-
-Na goedkeuring kiest een platformbeheerder in **Beheer → Filialen** het betreffende filiaal, vinkt **Medewerkersanalyse inschakelen** aan en kiest **Filiaal opslaan**. Via dezelfde instelling kan de analyse weer worden uitgeschakeld.
+De periodefilter geldt ook voor CSV- en JSON-exports. De databasebackup omvat alle opgeslagen dagen van het actieve filiaal, zonder accounts of wachtwoorden. Normen worden nooit automatisch aangepast.
 
 </details>
 
@@ -265,6 +265,7 @@ Tijden zijn in Nederlandse tijd (Europe/Amsterdam).
 
 | Datum | Tijd | Wat is er veranderd? |
 | --- | --- | --- |
+| 14 dec 2026 | 21:07 | **Historie & analyse** volledig herontworpen in lijn met de Vrachtplanner en Scanningspercentage: snelle periodeknoppen (`30 dgn`, `90 dgn`, `Dit jaar`, `Alle dagen`), vier overzichtelijke KPI-kaarten met nauwkeurigheidsbalk en effectief tempo t.o.v. norm, interactieve grafiek **Verloop per vrachtdag** (`Afwijking`, `Eindtijden`, `Tempo`) met klikbare details, **Per vrachtdag**-vergelijking, **Model & norminzicht**, verdiepende analyses (vrachtgrootte, normversies, Simacan-aankomst en colli vs. werktijd met normlijn), filterbare registraties en een moderne mobiele weergave in lichte en donkere modus. |
 | 14 dec 2026 | 17:26 | **Deel poster** toegevoegd aan Scanningspercentage: maak in één klik een scherpe, motiverende 4:5 **WhatsApp-teamposter** (week- of 4-wekenoverzicht, licht of donker, met namen of anoniem) met filiaalscore, budget, nieuwe kaarten, team op budget, compacte Kassa vs. Zelfscan (bij SCO), Top 3-podium, grootste stijgers, mini-trendlijn en begeleidende WhatsApp-tekst — direct deelbaar, te kopiëren of te downloaden als PNG. |
 | 14 dec 2026 | 16:18 | Mobiele weergave van **Scanningspercentage** mobile-first herontworpen met compacte weekbalk (uitklapbare week-/filiaalkiezer), duidelijkere KPI-hiërarchie, grotere en beter leesbare teksten en grafieklabels, een overzichtelijk dagpatroon per weekdag en uitklapbare uitleg (`ⓘ`), CUM-details en brongegevens (desktopweergave ongewijzigd). |
 | 14 dec 2026 | 15:57 | **Verloop per week** vernieuwd naar een strakke analytische grafiek met dunnere lijnen, subtielere punten, directe percentages bij alle datapunten (slim gepositioneerd zonder overlap), strakkere Y-asschaal, zonder vlakvulling of SCO-aandeel onder de X-as, betere schaling per schermformaat en interactieve weektooltips bij aanwijzen of tikken. |
