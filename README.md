@@ -251,6 +251,7 @@ Tijden zijn in Nederlandse tijd (Europe/Amsterdam).
 
 | Datum | Tijd | Wat is er veranderd? |
 | --- | --- | --- |
+| 14 dec 2026 | 10:10 | Volledig herontwerp van de Vrachtplanner (**Overzicht**, **Personeel** en **Vrachtgegevens**) met moderne kaarten, duidelijke statuskleuren, snelle dagwissel-knoppen (`‹`/`›`) tussen verwerkingsdagen en een compacte mobiele weergave in lichte en donkere modus. |
 | 14 dec 2026 | 09:33 | Optionele dagelijkse pushmelding op verwerkingsdagen toegevoegd onder **Account → Meldingen** (standaard `07:45`, per gebruiker instelbaar) met aankomsttijd, aantal colli, berekende eindtijd en directe link naar de dagplanning. |
 | 14 dec 2026 | 01:17 | Scanningspercentage opent voortaan automatisch op de meest recente beschikbare rapportweek en schakelt pas over naar de nieuwe week zodra dat rapport binnen is. |
 | 14 dec 2026 | 01:05 | Scanningspercentage uitgebreid met de kaart **Coachen & complimenteren** (stijgers t.o.v. eigen CUM, coachfocus, dagpatroon en optioneel zelfscan); **Account → Meldingen** toegevoegd voor optionele pushmeldingen en installatie als app op telefoon of desktop. |
