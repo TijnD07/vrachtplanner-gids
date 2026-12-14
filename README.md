@@ -28,6 +28,7 @@ Je kunt het Filiaalportaal op telefoon en desktop als app op je beginscherm zett
 1. Open **Account → Meldingen** in de bovenbalk.
 2. Kies **Meldingen inschakelen** om dit apparaat aan te melden voor meldingen van je actieve filiaal.
 3. Vink aan welke meldingen je wilt ontvangen (afhankelijk van je rol en rapportrechten):
+   - **Dagelijks vrachtoverzicht** — op verwerkingsdagen op je zelfgekozen tijdstip (standaard `07:45`), met verwachte aankomsttijd, aantal colli, berekende eindtijd (of melding als gegevens nog ontbreken) en directe link naar die dagplanning.
    - **Vrachtvertraging** — zodra Simacan 20 minuten of meer vertraging meldt.
    - **Capaciteitstekort** — zodra colli en rooster voor een aankomende vrachtdag niet uitkomen.
    - **Nieuwe scanningsrapporten** — zodra de wekelijkse iManage-cijfers binnen zijn.
@@ -250,6 +251,7 @@ Tijden zijn in Nederlandse tijd (Europe/Amsterdam).
 
 | Datum | Tijd | Wat is er veranderd? |
 | --- | --- | --- |
+| 14 dec 2026 | 09:33 | Optionele dagelijkse pushmelding op verwerkingsdagen toegevoegd onder **Account → Meldingen** (standaard `07:45`, per gebruiker instelbaar) met aankomsttijd, aantal colli, berekende eindtijd en directe link naar de dagplanning. |
 | 14 dec 2026 | 01:17 | Scanningspercentage opent voortaan automatisch op de meest recente beschikbare rapportweek en schakelt pas over naar de nieuwe week zodra dat rapport binnen is. |
 | 14 dec 2026 | 01:05 | Scanningspercentage uitgebreid met de kaart **Coachen & complimenteren** (stijgers t.o.v. eigen CUM, coachfocus, dagpatroon en optioneel zelfscan); **Account → Meldingen** toegevoegd voor optionele pushmeldingen en installatie als app op telefoon of desktop. |
 | 14 dec 2026 | 00:22 | Scanningspercentage toont nu ook de filiaalnaam in de kop en de donkere modus start zonder kleurflits. |
