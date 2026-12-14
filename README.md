@@ -20,6 +20,23 @@
 
 Het oude adres `vrachtplanner.tijnd.nl` verwijst door naar het nieuwe. Op het nieuwe adres meld je je één keer opnieuw aan. Voor gebruik van het portaal zelf heb je geen Microsoft-account nodig; dat is alleen relevant voor het koppelen van bronnen.
 
+<details>
+<summary><strong>🔔 Meldingen instellen en als app op je beginscherm zetten</strong></summary>
+
+Je kunt het Filiaalportaal op telefoon en desktop als app op je beginscherm zetten en optionele pushmeldingen ontvangen, zonder aparte berichtenapp.
+
+1. Open **Account → Meldingen** in de bovenbalk.
+2. Kies **Meldingen inschakelen** om dit apparaat aan te melden voor meldingen van je actieve filiaal.
+3. Vink aan welke meldingen je wilt ontvangen (afhankelijk van je rol en rapportrechten):
+   - **Vrachtvertraging** — zodra Simacan 20 minuten of meer vertraging meldt.
+   - **Capaciteitstekort** — zodra colli en rooster voor een aankomende vrachtdag niet uitkomen.
+   - **Nieuwe scanningsrapporten** — zodra de wekelijkse iManage-cijfers binnen zijn.
+   - **Bronlogin verlopen** — voor beheerders, als een bron opnieuw aanmelden vraagt.
+4. Gebruik **Testmelding sturen** om direct te controleren of meldingen doorkomen. Meldingen bevatten geen medewerkersnamen.
+5. Wil je het portaal als app installeren? Gebruik **Installeer als app** in hetzelfde venster (Android/desktop) of tik op iPhone/iPad op **Deel → Zet op beginscherm** en open daarna de app vanaf je beginscherm.
+
+</details>
+
 ## Vrachtplanner
 
 Van rooster en vrachtgegevens naar een verwachte eindtijd voor de colli.
@@ -114,6 +131,17 @@ Open **Scanningspercentage** via het menu. Dit dashboard toont de Kruidvatclub-w
 - Wissel bij **Ranglijsten** tussen een **week** en het **jaar**. Beide gebruiken dezelfde weergave. De weekranglijst gebruikt per caissière het officiële weektotaal (**Totaal**) uit iManage en houdt **CUM** apart.
 - De **Hall of Fame** staat boven de trendgrafiek. De streakkaart licht de langste reeks uit. Week- en jaaroverzichten gebruiken de rapporten die zijn ingeladen; een jaaroverzicht is niet automatisch een volledig jaar.
 - Individuele kassascores, ranglijsten en streaks per medewerker horen bij de afzonderlijke toegang tot individuele gegevens. Houd bij het interpreteren van hoge of lage percentages rekening met het volume en het aantal beschikbare weken.
+
+</details>
+
+<details>
+<summary><strong>🎯 Coachen &amp; complimenteren en dagpatroon</strong></summary>
+
+Met toegang tot individuele kassascores toont het dashboard de kaart **Coachen & complimenteren** voor de gekozen week (alleen medewerkers met minimaal 25 transacties):
+
+- **Complimenten · Grootste stijgers** — licht tot drie collega's uit die minstens +1,0 procentpunt hoger scoorden dan hun eigen jaargemiddelde (**CUM**). Zo beloon je zichtbare groei, ook buiten de top 3 van de ranglijst.
+- **Coachen · Onder weekbudget** — toont wie onder het weekbudget bleef met een duidelijk patroonlabel (*Incidenteel*, *Stijgend*, *Dip t.o.v. CUM* of *Structureel*), de zwakste werkdag van de week en een concreet doel (bijv. *~1 extra kaart per 20 klanten*).
+- **Dagpatroon kassa’s** — toont het gewogen kassapercentage per dag van de week en licht de zwakste dag uit als die onder budget lag. Als een filiaal zelfscan (SCO) gebruikt, verschijnt die score er direct onder.
 
 </details>
 
@@ -222,6 +250,7 @@ Tijden zijn in Nederlandse tijd (Europe/Amsterdam).
 
 | Datum | Tijd | Wat is er veranderd? |
 | --- | --- | --- |
+| 14 dec 2026 | 01:05 | Scanningspercentage uitgebreid met de kaart **Coachen & complimenteren** (stijgers t.o.v. eigen CUM, coachfocus, dagpatroon en optioneel zelfscan); **Account → Meldingen** toegevoegd voor optionele pushmeldingen en installatie als app op telefoon of desktop. |
 | 14 dec 2026 | 00:22 | Scanningspercentage toont nu ook de filiaalnaam in de kop en de donkere modus start zonder kleurflits. |
 | 13 dec 2026 | 22:33 | Overzichtelijkere beheerschermen voor **Gebruikers**, **Systeemstatus** en **Filialen**; **Scanningspercentage** volgt nu zowel lichte als donkere modus. |
 | 13 dec 2026 | 22:21 | WatsOnline kiest nu automatisch de juiste roosterweek op basis van de verwerkingsdatum. |
