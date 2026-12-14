@@ -149,6 +149,18 @@ Met toegang tot individuele kassascores toont het dashboard twee aparte, overzic
 </details>
 
 <details>
+<summary><strong>📲 Resultaten als WhatsApp-teamposter delen</strong></summary>
+
+Je hoeft niet alle collega's toegang tot het dashboard te geven om wekelijks of maandelijks de resultaten te delen:
+
+1. Klik bovenaan in **Scanningspercentage** op **Deel poster**.
+2. Kies **Week** of **4 weken**, kies **Licht** (standaard) of **Donker** en bepaal of je **Met namen** of **Anoniem** wilt delen.
+3. De poster (scherp 4:5 PNG-formaat) toont in één oogopslag de filiaalscore t.o.v. budget, uitgegeven kaarten, team op budget, compacte Kassa vs. Zelfscan (alleen bij SCO-filialen), het Top 3- of Hall of Fame-podium, de grootste stijgers t.o.v. eigen CUM en een mini-trendlijn van de laatste weken — bewust zonder coachlijst of laagste scorenden.
+4. Gebruik **Deel via WhatsApp** (op telefoon), **Kopieer afbeelding** (direct plakken in WhatsApp Web) of **Download PNG**, en kopieer zo gewenst de korte **Begeleidende tekst** erbij.
+
+</details>
+
+<details>
 <summary><strong>🔄 Ontbrekende of nog niet vernieuwde rapporten</strong></summary>
 
 iManage levert het filiaaltotaal en het rapport per caissière afzonderlijk. Die kunnen op verschillende momenten beschikbaar zijn. Een lege week betekent niet automatisch dat er niets is gescand. Is een rapport nog niet zichtbaar? Controleer de bronstatus met je beheerder.
@@ -253,6 +265,7 @@ Tijden zijn in Nederlandse tijd (Europe/Amsterdam).
 
 | Datum | Tijd | Wat is er veranderd? |
 | --- | --- | --- |
+| 14 dec 2026 | 17:26 | **Deel poster** toegevoegd aan Scanningspercentage: maak in één klik een scherpe, motiverende 4:5 **WhatsApp-teamposter** (week- of 4-wekenoverzicht, licht of donker, met namen of anoniem) met filiaalscore, budget, nieuwe kaarten, team op budget, compacte Kassa vs. Zelfscan (bij SCO), Top 3-podium, grootste stijgers, mini-trendlijn en begeleidende WhatsApp-tekst — direct deelbaar, te kopiëren of te downloaden als PNG. |
 | 14 dec 2026 | 16:18 | Mobiele weergave van **Scanningspercentage** mobile-first herontworpen met compacte weekbalk (uitklapbare week-/filiaalkiezer), duidelijkere KPI-hiërarchie, grotere en beter leesbare teksten en grafieklabels, een overzichtelijk dagpatroon per weekdag en uitklapbare uitleg (`ⓘ`), CUM-details en brongegevens (desktopweergave ongewijzigd). |
 | 14 dec 2026 | 15:57 | **Verloop per week** vernieuwd naar een strakke analytische grafiek met dunnere lijnen, subtielere punten, directe percentages bij alle datapunten (slim gepositioneerd zonder overlap), strakkere Y-asschaal, zonder vlakvulling of SCO-aandeel onder de X-as, betere schaling per schermformaat en interactieve weektooltips bij aanwijzen of tikken. |
 | 14 dec 2026 | 15:40 | De grafiek **Verloop per week** rustiger en overzichtelijker gemaakt bij filialen met zelfscan (eindlabels zonder overlap bij meerdere lijnen, weeklabels zodra je één lijn kiest) en voorzien van een slimme standaardperiode op basis van de beschikbare historie (zoals **Alle (6 wk)**). |
