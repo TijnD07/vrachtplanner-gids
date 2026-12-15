@@ -55,7 +55,7 @@ Klap een functie uit voor de uitleg en gebruiksstappen. Welke knoppen je ziet, h
 Open **Planning → Overzicht**. Je ziet het aantal colli, de start van het vullen, de verwachte eindtijd en eventuele waarschuwingen over de bezetting.
 
 - **Berekening bekijken** toont hoe voorbereiding, kassa, pauzes en overig werk meetellen.
-- **Aantallen per taak tonen** maakt de verdeling van de capaciteit per tijdvak zichtbaar.
+- **Aantallen tonen** maakt de verdeling van de capaciteit per tijdvak zichtbaar. Uitgebreidere uitleg vind je overal via de compacte **ⓘ**-knop naast een kop of veld.
 - **Vrachtgegevens** bevat het aantal colli, de trolleys en de vroegste start voor de voorbereiding. De verwerkingsdatum kan afwijken van de leverdatum.
 
 </details>
@@ -268,6 +268,7 @@ Tijden zijn in Nederlandse tijd (Europe/Amsterdam).
 
 | Datum | Tijd | Wat is er veranderd? |
 | --- | --- | --- |
+| 15 dec 2026 | 10:32 | Het volledige Filiaalportaal opgeschoond voor meer visuele rust en minder scrollen (vooral op mobiel): overbodige ondertitels, herhalingen en vanzelfsprekende hulpteksten zijn verwijderd en uitgebreidere toelichtingen zijn verplaatst naar compacte informatieknoppen (**ⓘ**) en inklapbare secties op Vrachtplanner, Scanningspercentage, Historie & analyse, Rekeninstellingen, Gebruikers, Filialen, Bronnen en Meldingen. |
 | 14 dec 2026 | 23:55 | Nieuw optioneel meldingstype **Herinnering vrachtregistratie** onder **Account → Meldingen** (voor leidinggevenden en beheerders): stuurt op verwerkingsdagen een herinnering rond de actuele voorspelde eindtijd en een tweede herinnering op een zelf instelbaar tijdstip (standaard `18:00`, met minstens 60 min ertussen) zolang de vracht nog niet klaar is gemeld, met directe link naar die dagplanning; zodra iemand de vracht registreert vervallen resterende herinneringen direct. |
 | 14 dec 2026 | 22:25 | **Bronnen aanmelden** sterk vereenvoudigd en mobielvriendelijker gemaakt: één **Aanmelden bij Microsoft-bronnen** verbindt en controleert Simacan, Colli (WatsInStore) en iManage automatisch zonder op *Klaar en controleren* te klikken, met per filiaal instelbaar Microsoft-account, mobiele weergave van de echte Microsoft-pagina, één prominente knop voor telefonische MFA (**Bellen naar**) met behoud van overige opties, stille SSO-verversing voor iManage en automatische afronding bij WatsOnline. |
 | 14 dec 2026 | 21:22 | Tabblad **Medewerkers** in Historie & analyse vereenvoudigd door de losse afwijkingsgrafiek en medewerkerstabel samen te voegen tot één overzichtskaart met inline balken, sorteermogelijkheid (**Naam** / **Afwijking**) en compacte mobiele kaarten zonder dubbele informatie. |
