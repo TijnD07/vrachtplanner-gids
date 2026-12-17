@@ -170,6 +170,8 @@ iManage levert het filiaaltotaal en het rapport per caissière afzonderlijk. Die
 
 ## Beheer
 
+Via de horizontale navigatiebalk bovenin wissel je snel tussen **Overzicht** (met live statuskaarten en eventuele meldingen voor bronnen of systeemcontroles), **Filialen** (of **Mijn filiaal**), **Rekeninstellingen**, **Bronnen**, **Gebruikers** en **Systeemstatus**.
+
 <details>
 <summary><strong>🔗 Bronnen aanmelden (Microsoft-bronnen &amp; WatsOnline) en iManage-imports beheren</strong></summary>
 
@@ -197,11 +199,11 @@ Geef gebruikers alleen de toegang die ze nodig hebben voor het juiste filiaal. E
 </details>
 
 <details>
-<summary><strong>⚙️ Rekeninstellingen, accounts en filialen beheren</strong></summary>
+<summary><strong>⚙️ Rekeninstellingen, filialen, gebruikers en systeemstatus beheren</strong></summary>
 
-Onder **Beheer → Rekeninstellingen** stel je openingstijden, tempo, kassacapaciteit en **Voorbereiding en overige werkzaamheden** in. Die instellingen gelden per filiaal. Bij **Kassa opmaken** vul je klokminuten in. De planner reserveert twee medewerkers tegelijk, dus 30 minuten kost samen één persoonuur. Trek dat alleen van **Overig werk** af als het daar al in zat.
+Onder **Beheer → Rekeninstellingen** staan tempo, kassacapaciteit, **Voorbereiding & overig** en winkeltijden overzichtelijk in afzonderlijke kaarten (met bovenin snelle onderwerpfilters). Wijzigingen worden automatisch opgeslagen voor het actieve filiaal. Bij **Kassa opmaken** vul je klokminuten in; de planner reserveert twee medewerkers tegelijk, dus 30 minuten kost samen één persoonuur. Trek dat alleen van **Overig werk** af als het daar al in zat.
 
-Bij **Gebruikers** beheer je accounts, rollen en actieve toegang. Platformbeheerders kunnen ook **Filialen** beheren en tussen filialen wisselen. Onder **Account** kies je lichte of donkere modus. Bij aanmelden kun je kiezen om 30 dagen aangemeld te blijven op dat apparaat.
+Onder **Beheer → Filialen** (of **Mijn filiaal**) stel je lever- en verwerkingsdagen van maandag t/m zondag in, reguliere openingstijden per weekdag en de bronkoppeling. Bij **Gebruikers** filter en beheer je accounts, rollen, actieve toegang en wachtwoorden. Onder **Systeemstatus** controleer je database-integriteit, worker, bronstatus en download je met één knop een databasebackup van het actieve filiaal. Onder **Account** kies je lichte of donkere modus; bij aanmelden kun je kiezen om 30 dagen aangemeld te blijven op dat apparaat.
 
 </details>
 
@@ -268,6 +270,7 @@ Tijden zijn in Nederlandse tijd (Europe/Amsterdam).
 
 | Datum | Tijd | Wat is er veranderd? |
 | --- | --- | --- |
+| 17 dec 2026 | 15:41 | **Beheer** volledig herontworpen in dezelfde stijl als de rest van het Filiaalportaal: één horizontale navigatiebalk voor **Overzicht**, **Filialen**, **Rekeninstellingen**, **Bronnen**, **Gebruikers** en **Systeemstatus**, een nieuw live **Beheer → Overzicht** met statuskaarten en waarschuwingen, overzichtelijkere kaarten voor weekdagen, bronstatussen, gebruikers en databaseback-ups, en volledige mobiele en donkere ondersteuning. |
 | 15 dec 2026 | 10:32 | Het volledige Filiaalportaal opgeschoond voor meer visuele rust en minder scrollen (vooral op mobiel): overbodige ondertitels, herhalingen en vanzelfsprekende hulpteksten zijn verwijderd en uitgebreidere toelichtingen zijn verplaatst naar compacte informatieknoppen (**ⓘ**) en inklapbare secties op Vrachtplanner, Scanningspercentage, Historie & analyse, Rekeninstellingen, Gebruikers, Filialen, Bronnen en Meldingen. |
 | 14 dec 2026 | 23:55 | Nieuw optioneel meldingstype **Herinnering vrachtregistratie** onder **Account → Meldingen** (voor leidinggevenden en beheerders): stuurt op verwerkingsdagen een herinnering rond de actuele voorspelde eindtijd en een tweede herinnering op een zelf instelbaar tijdstip (standaard `18:00`, met minstens 60 min ertussen) zolang de vracht nog niet klaar is gemeld, met directe link naar die dagplanning; zodra iemand de vracht registreert vervallen resterende herinneringen direct. |
 | 14 dec 2026 | 22:25 | **Bronnen aanmelden** sterk vereenvoudigd en mobielvriendelijker gemaakt: één **Aanmelden bij Microsoft-bronnen** verbindt en controleert Simacan, Colli (WatsInStore) en iManage automatisch zonder op *Klaar en controleren* te klikken, met per filiaal instelbaar Microsoft-account, mobiele weergave van de echte Microsoft-pagina, één prominente knop voor telefonische MFA (**Bellen naar**) met behoud van overige opties, stille SSO-verversing voor iManage en automatische afronding bij WatsOnline. |
